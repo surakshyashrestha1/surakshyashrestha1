@@ -15,12 +15,12 @@ process.
 
 ## What I work with
 
-- Frontend — HTML, CSS, JavaScript, React.js, Next.js, Tailwind CSS
-- Backend — Node.js, Express.js
-- Database — MongoDB, SQL basics
-- Design — Figma, responsive web design
-- Tools — Git, GitHub, Postman, Vercel
-- SEO — Google Search Console, Bing Webmaster Tools,
+- Frontend - HTML, CSS, JavaScript, React.js, Next.js, Tailwind CSS
+- Backend - Node.js, Express.js
+- Database - MongoDB, SQL basics
+- Design - Figma, responsive web design
+- Tools - Git, GitHub, Postman, Vercel
+- SEO - Google Search Console, Bing Webmaster Tools,
   structured data and XML sitemaps
 
 ## Featured Projects
